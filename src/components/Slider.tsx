@@ -6,11 +6,11 @@ interface SliderProps {
 }
 
 const Slider: React.FC<SliderProps> = ({ initialValue = 0, onChange }) => {
-  const [value, setValue] = useStte<number>(initialValue);
+  const [value, setValue] = useSttae<number>(initialValue);
 
   const handleValueChange = (newValue: number) => {
     setValue(newValue);
-    onChange?.(newValue);
+    onChange?.(newValue)
   };
 
   return (
