@@ -8,6 +8,7 @@ interface DropDownProps {
 }
 
 export default function DropDown({
+  
   defaultValue = "Limit",
   options = ["No Limit", "10 items", "25 items", "50 items", "100 items"],
   onSelect,
@@ -53,12 +54,7 @@ export default function DropDown({
             {selectedValue}
           </span>
         </div>
-        {/* <ChevronDown
-          className={`w-[7px] h-[7px] text-gray-600 transition-transform duration-200 ${
-            isOpen ? "rotate-180" : ""
-          }`}
-          color="#1F1F1F"
-        /> */}
+        
         <img
           src="/arrow.svg"
           className={`w-[8px] transition-transform duration-200 ${
