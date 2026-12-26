@@ -8,7 +8,6 @@ interface DropDownProps {
 }
 
 export default function DropDown({
-  
   defaultValue = "Limit",
   options = ["No Limit", "10 items", "25 items", "50 items", "100 items"],
   onSelect,
