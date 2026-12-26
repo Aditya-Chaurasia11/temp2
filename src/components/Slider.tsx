@@ -6,7 +6,7 @@ interface SliderProps {
 }
 
 const Slider: React.FC<SliderProps> = ({ initialValue = 0, onChange }) => {
-  const [value, setValue] = useStte<number>(initialValue);
+  const [value, setValue] = useState<number>(initialValue);
 
   const handleValueChange = (newValue: number) => {
     setValue(newValue);
@@ -23,7 +23,7 @@ const Slider: React.FC<SliderProps> = ({ initialValue = 0, onChange }) => {
             {[0, 25, 50, 75, 100].map((mark: number) => (
               <div key={mark} className="w-[2px] h-[7px] bg-[#D9D9D9]"></div>
             ))}
-          
+           </div>
 
           <div
             className="absolute top-1/2 -translate-y-1/2 w-6 h-6 bg-[#D9D9D9] rounded-full cursor-pointer shadow-sm flex items-center justify-center z-10"
