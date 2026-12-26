@@ -1,11 +1,10 @@
-import { useState } from "react";
 import { Star } from "lucide-react";
 import DropDown from "./DropDown";
 import Slider from "./Slider";
 
 const TradingInterface = () => {
   const [activeTab, setActiveTab] = useState("BUY/LONG");
-  const [activeOrderTab, setActiveOrderTab] = useState("OPEN ORDERS");
+  const [activeOrderTab, setActiveOrderTab] = useStte("OPEN ORDERS");
   const [hideOtherPairs, setHideOtherPairs] = useState(false);
 
   const orderBookData = [
@@ -13,7 +12,7 @@ const TradingInterface = () => {
     { price: "37¢", shares: "14,984.00" },
     { price: "36¢", shares: "14,984.00" },
     { price: "35.5¢", shares: "14,984.00" },
-    { price: "35¢", shares: "14,984.00" },
+    { price: "35¢", shares: "14,984.00" }
     { price: "34.5¢", shares: "14,984.00", current: true },
     { price: "34¢", shares: "14,984.00" },
     { price: "33.5¢", shares: "14,984.00" },
