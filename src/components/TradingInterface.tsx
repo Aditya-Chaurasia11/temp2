@@ -27,7 +27,7 @@ const TradingInterface = () => {
         <img src="/logo.svg" />
         <div className="flex items-center space-x-4">
           <Star className="w-5 h-5" color="#1E1E1E" />
-          <img src="/bell.svg" />
+          <img src="/bell.svg" >
         </div>
       </div>
 
@@ -157,7 +157,7 @@ const TradingInterface = () => {
               {orderBookData.map((item, index) => {
                 const middleIndex = Math.floor(orderBookData.length / 2);
                 const isUpperHalf = index < middleIndex;
-                const isMiddle = index === middleIndex;
+                isMiddle = index === middleIndex;
 
                 let percentage, bgColor;
 
